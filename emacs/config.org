@@ -806,6 +806,13 @@ For my CV, I use a custom class (pi26cv). In order to use it from org-mode, I ne
                    ("\\subparagraph{%s}" . "\\subparagraph*{%s}")))
 #+END_SRC
 
+To have proper markdown export (i.e., so it looks nice on github), I use [[https://github.com/larstvei/ox-gfm][ox-gfm]]. Don't use =markdown= in the =org-export= menu, use "Github flavoured markdown" (=[g]= key).
+
+#+BEGIN_SRC elisp :tangle no
+(use-package ox-gfm
+  :ensure t
+ )
+#+END_SRC
 
 * Projects
 ** Projectile
@@ -1473,7 +1480,7 @@ Now, the main function sets all the common keybindings that I use (many of which
   ;;				      list list_comprehension
   ;;				      dictionary dictionary_comprehension
   ;;				      parenthesized_expression subscript)))
-  :hook ((python-base-mode yaml-mode) . indent-bars-mode))
+  :hook ((python-base-mode c++-mode shell-script-mode yaml-mode) . indent-bars-mode))
 #+END_SRC
 
 #+RESULTS:

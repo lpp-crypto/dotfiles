@@ -793,6 +793,20 @@ There seems to be a complication: =tags-todo= cannot display a deadline. I will 
 #+RESULTS:
 : my/org-agenda-prefix-with-title
 
+** Org export
+For my CV, I use a custom class (pi26cv). In order to use it from org-mode, I need the following snippet, and to copy the =pi26cv.cls= file into =~/.texlive2021/texmf-var/=.
+
+#+BEGIN_SRC elisp 
+(add-to-list 'org-latex-classes
+                 '("pi26cv" "\\documentclass{pi26cv}"
+                   ("\\section{%s}" . "\\section*{%s}")
+                   ("\\subsection{%s}" . "\\subsection*{%s}")
+                   ("\\subsubsection{%s}" . "\\subsubsection*{%s}")
+                   ("\\paragraph{%s}" . "\\paragraph*{%s}")
+                   ("\\subparagraph{%s}" . "\\subparagraph*{%s}")))
+#+END_SRC
+
+
 * Projects
 ** Projectile
 Setup projectile

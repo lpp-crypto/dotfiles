@@ -111,6 +111,8 @@ floating_modifier $mod normal
 *** Moving Around
 For the laptop keyboard:
 #+BEGIN_SRC sh
+bindsym $mod+f focus mode_toggle
+
 # Move your focus around
 bindsym $mod+$left focus left
 bindsym $mod+$down focus down
@@ -268,6 +270,7 @@ bindsym $mod+z exec sh ~/dotfiles/scripts/capture.sh
 
 #+BEGIN_SRC sh
 for_window [title="^capture$"] floating enable
+for_window [title="^Ediff$"] floating enable
 #+END_SRC
 ** Special keys
 *** Screencap

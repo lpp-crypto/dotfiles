@@ -15,9 +15,9 @@ if [[ "$FILE_NAME" == "" ]]; then
     FILE_NAME="img"
 fi
 
-FULL_NAME=$TARGET_DIR$FILE_NAME.png
+FULL_NAME=$TARGET_DIR/$FILE_NAME.png
 if [[ -f "$FULL_NAME" ]]; then
-    FULL_NAME=$TARGET_DIR$FILE_NAME-$TMP.png
+    FULL_NAME=$TARGET_DIR/$FILE_NAME-$TMP.png
 fi
 
 # moving the image and telling the user about it

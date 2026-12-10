@@ -797,13 +797,14 @@ There seems to be a complication: =tags-todo= cannot display a deadline. I will 
 For my CV, I use a custom class (pi26cv). In order to use it from org-mode, I need the following snippet, and to copy the =pi26cv.cls= file into =~/.texlive2021/texmf-var/=.
 
 #+BEGIN_SRC elisp 
+(require 'ox-latex)
 (add-to-list 'org-latex-classes
-                 '("pi26cv" "\\documentclass{pi26cv}"
-                   ("\\section{%s}" . "\\section*{%s}")
-                   ("\\subsection{%s}" . "\\subsection*{%s}")
-                   ("\\subsubsection{%s}" . "\\subsubsection*{%s}")
-                   ("\\paragraph{%s}" . "\\paragraph*{%s}")
-                   ("\\subparagraph{%s}" . "\\subparagraph*{%s}")))
+               '("pi26cv" "\\documentclass{pi26cv}"
+                 ("\\section{%s}" . "\\section*{%s}")
+                 ("\\subsection{%s}" . "\\subsection*{%s}")
+                 ("\\subsubsection{%s}" . "\\subsubsection*{%s}")
+                 ("\\paragraph{%s}" . "\\paragraph*{%s}")
+                 ("\\subparagraph{%s}" . "\\subparagraph*{%s}")))
 #+END_SRC
 
 To have proper markdown export (i.e., so it looks nice on github), I use [[https://github.com/larstvei/ox-gfm][ox-gfm]]. Don't use =markdown= in the =org-export= menu, use "Github flavoured markdown" (=[g]= key).

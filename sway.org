@@ -21,8 +21,10 @@ exec_always mako
 ** Servers
 *** etabli
 #+BEGIN_SRC sh 
-exec_always python ~/workshop/etabliv2/tests/daemon.py 
+exec_always ~/dotfiles/pi26venv/bin/etabli_daemon
 #+END_SRC
+
+#+RESULTS:
 
 ** Waybar
 The following simply starts =waybar= (see [[./waybar.org]] for its configuration).
